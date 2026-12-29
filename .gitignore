@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.faithcode/checkpoints/
+.faithcode/sessions/
+.faithcode/artifacts/
+.faithcode/projects/
+.faithcode/schedules.json
+.faithcode/schedule-results/
+.faithcode/handoffs/
+.faithcode/usage.json
+.faithcode/active_project.txt
+.env
+*.egg-info/
