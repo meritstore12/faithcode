@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faithcode"
+version = "0.1.0"
+description = "FaithCode: a free, original, clean-room terminal coding agent and Claude-Pro-style workspace (local/free-tier/BYOK models, no paywall)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+faithcode = "faithcode.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["faithcode*"]
+
+[tool.setuptools.package-data]
+faithcode = ["bundled_skills/*/SKILL.md", "bundled_agents/*.md"]
